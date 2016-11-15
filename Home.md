@@ -26,3 +26,5 @@ Chrome でしか動作しません。
 1. 1番
 2. 2番
 3. 3番
+
+[ニコニコ動画](http://www.nicovideo.jp)
