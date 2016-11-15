@@ -39,3 +39,4 @@ function square(n){
 |バナナ|車|
 
 [ニコニコ動画](http://www.nicovideo.jp)
+[こちら](Results)
