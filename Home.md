@@ -38,5 +38,5 @@ function square(n){
 |リンゴ|飛行機|
 |バナナ|車|
 
-[ニコニコ動画](http://www.nicovideo.jp)
-[こちら](Results)
+[ニコニコ動画](http://www.nicovideo.jp)  
+[こちら](Results)  
